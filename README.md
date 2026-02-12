@@ -39,34 +39,35 @@ Instead, it provides the machine learning logic and embedding-based similarity f
 
 ## Project Structure
 
+```
 intern_recommendation_system/
 │
 ├── app/
-│   ├── main.py                # Entry point - runs recommendations
-│   ├── ui.py                  # (Optional) UI/API integration
+│   ├── main.py              # Entry point - runs recommendations
+│   └── ui.py                # (Optional) UI/API integration
 │
 ├── data/
-│   ├── CLEANED_INTERNSHIPS.csv   # Internship dataset
+│   └── CLEANED_INTERNSHIPS.csv   # Internship dataset
 │
-├── models/                    # Reserved for ML model storage
+├── models/                  # Reserved for ML model storage
 │
-├── notebooks/                 # Exploratory data analysis
+├── notebooks/               # Exploratory Data Analysis
 │
-├── saved_embeddings/          # Optional: precomputed TF-IDF vectors
+├── saved_embeddings/        # Optional: Precomputed TF-IDF vectors
 │
 ├── src/
-│   ├── preprocessing.py       # Dataset loading & text cleaning
-│   ├── embedding_model.py     # TF-IDF embedding generator
-│   ├── recommender.py         # Similarity ranking logic
-│   ├── utils.py               # Helper functions
+│   ├── preprocessing.py     # Dataset loading & text cleaning
+│   ├── embedding_model.py   # TF-IDF embedding generator
+│   ├── recommender.py       # Similarity ranking logic
+│   └── utils.py             # Helper functions
 │
-├── tests/                     # Unit tests (optional)
+├── tests/                   # Unit tests (optional)
 │
-├── requirements.txt           # Project dependencies
-├── README.md                  # Documentation
+├── requirements.txt         # Project dependencies
+└── README.md                # Documentation
+```
 
 ---
-
 
 ## Prerequisites
 
