@@ -1,5 +1,43 @@
+#  Internship Recommender ML Engine
 
- Project Structure
+A modular machine learning recommendation engine designed to match candidates with relevant internships based on skills, preferences, location, and job descriptions.
+This repository contains only the ML recommendation module, intended to be integrated into a larger full-stack internship recommendation platform.
+
+---
+
+##  Project Purpose
+
+This repository implements the core recommendation engine that powers an internship matching system.
+It does NOT include the final user-facing application.  
+Instead, it provides the machine learning logic and embedding-based similarity framework that will be integrated into another full-fledged internship recommendation system.
+
+---
+
+##  Key Features
+
+- Internship data preprocessing pipeline
+- Text normalization and cleaning
+- Embedding-based similarity matching
+- Skill and preference-aware recommendation logic
+- Location-aware filtering
+- Precomputed embedding storage
+- Modular architecture for backend integration
+- Unit testing for model reliability
+
+---
+
+##  Architecture Overview
+1. Internship dataset preprocessing
+2. Text embedding generation for job descriptions
+3. Candidate preference vector construction
+4. Similarity-based ranking mechanism
+5. Top-N internship recommendations
+
+---
+
+
+
+## Project Structure
 
 intern_recommendation_system/
 │
@@ -27,7 +65,10 @@ intern_recommendation_system/
 ├── requirements.txt           # Project dependencies
 ├── README.md                  # Documentation
 
- Prerequisites
+---
+
+
+## Prerequisites
 
 Python 3.9 – 3.11
 
@@ -42,9 +83,10 @@ Create Virtual Environment
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 
+---
 
 
-Install Dependencies
+## Install Dependencies
 
 pip install -r requirements.txt
 
@@ -52,9 +94,10 @@ Run the Recommendation Engine
 
 python -m app.main
 
+---
 
 
-Dataset Format Requirements
+## Dataset Format Requirements
 
 CSV must contain the following columns:
 
@@ -66,7 +109,6 @@ duration
 stipend
 source_link
 type
-
 
 It should be placed in:
 
@@ -108,6 +150,25 @@ data/CLEANED_INTERNSHIPS.csv
 Then rerun:
 
 python -m app.main
+
+---
+
+## ##  Designed for Integration
+
+The following folders:
+
+- `models/`
+- `notebooks/`
+- `saved_embeddings/`
+- `tests/`
+
+are part of a larger internship recommendation platform and will be integrated into a full-fledged application layer in a separate project.
+
+This repository focuses exclusively on the machine learning recommendation engine.
+
+---
+
+
 
 
 
